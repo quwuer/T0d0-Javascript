@@ -1,0 +1,62 @@
+body{
+  min-height: 100dvh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  background-color: bisque;
+}
+button:hover{
+  cursor: pointer;
+}
+
+.input-container{
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  width: 25%;
+  gap: 5px;
+}
+.input-box{
+  border: none;
+  border-radius: 5px;
+  height: 30px;
+}
+.add-btn{
+  border-radius: 5px;
+  background-color: rgb(41, 41, 244);
+  color: white;
+  border: none;
+}
+.btn-add:hover{
+  background-color: rgb(58, 58, 250);
+}
+.taskList-container{
+  display: flex;
+  flex-direction: column;
+  list-style-type: none;
+  padding: 0;
+  width: 50%;
+  gap: 10px;
+}
+.task{
+  border: 2px solid rgb(230, 207, 207);
+  padding: 10px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  list-style: none;
+}
+.completed{
+  text-decoration: line-through;
+}
+.delete-btn{
+  margin-left: auto;
+  border-radius: 5px;
+  width: 60px;
+  border: none;
+  color: rgb(255, 0, 0);
+  background-color: bisque;
+}
